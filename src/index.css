@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html { scroll-behavior: smooth; }
+body { @apply bg-white text-slate-600 font-sans antialiased; }
+h1, h2, h3, h4 { @apply text-slate-900; }
+:focus-visible { outline: 2px solid #0b63d6; outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+@layer components {
+  .container-x { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+  .section { @apply py-20 sm:py-24; }
+  .glass { @apply rounded-2xl border border-slate-200 bg-white shadow-[0_8px_30px_-12px_rgba(15,23,42,0.15)]; }
+  .gradient-text { @apply bg-gradient-to-r from-sky-500 via-brand-blue to-brand-purple bg-clip-text text-transparent; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition duration-300; }
+  .btn-primary { @apply btn bg-gradient-to-r from-brand-blue to-brand-purple text-white shadow-glow hover:-translate-y-0.5 hover:brightness-110; }
+  .btn-ghost { @apply btn border border-slate-300 bg-white text-slate-800 hover:border-brand-blue hover:bg-slate-50; }
+  .input { @apply w-full rounded-xl border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 placeholder:text-slate-400 focus:border-brand-blue focus:outline-none; }
+}
